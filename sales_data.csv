@@ -1,0 +1,11 @@
+order_id,customer_id,order_date,product_category,quantity,unit_price,payment_method,region
+1001,C001,2026-01-02,Electronics,2,450.00,Credit Card,South
+1002,C002,2026-01-03,Home,1,120.50,Debit Card,West
+1003,C003,2026-01-04,Fashion,3,45.99,Credit Card,East
+1004,C004,2026-01-05,Electronics,1,700.00,PayPal,North
+1005,C005,2026-01-06,Grocery,5,12.25,Cash,South
+1006,C006,2026-01-07,Home,,80.00,Credit Card,West
+1007,C007,2026-01-08,Fashion,2,,Debit Card,East
+1008,C008,2026-01-09,Electronics,1,650.00,Credit Card,North
+1009,C009,2026-01-10,Grocery,4,15.75,Cash,South
+1010,C010,2026-01-11,Home,2,95.00,PayPal,West
